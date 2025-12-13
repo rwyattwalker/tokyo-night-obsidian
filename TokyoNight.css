@@ -202,7 +202,7 @@
   --link-external-color: var(--magenta);
   --link-external-color-hover: var(--cyan);
 
-  --checkbox-radius: var(--radius-l);
+  /*--checkbox-radius: var(--radius-l);*/
   --checkbox-color: var(--green);
   --checkbox-color-hover: var(--green);
   --checkbox-marker-color: var(--bg);
